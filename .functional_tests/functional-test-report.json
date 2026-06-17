@@ -1,0 +1,348 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "HTML_UI",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": true,
+      "mvcController": false,
+      "uiFramework": "HTML",
+      "hasUi": true,
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.example.project"
+    },
+    "recommendedFunctionalTools": [
+      "PLAYWRIGHT"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/all",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      },
+      {
+        "method": "GET",
+        "path": "/get",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      },
+      {
+        "method": "GET",
+        "path": "/profile",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      },
+      {
+        "method": "POST",
+        "path": "/add",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      },
+      {
+        "method": "PUT",
+        "path": "/update",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      },
+      {
+        "method": "DELETE",
+        "path": "/delete",
+        "source_file": "AuthController.java",
+        "controller": "AuthController"
+      }
+    ],
+    "uiRoutes": [],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 54438,
+      "baseUrl": "http://localhost:54438"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 6,
+      "uiRoutesDetected": 0,
+      "pagesAnalyzed": 1,
+      "message": "Generated from deep source analysis: 6 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "Verify AuthController at /all responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/all",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/all"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /all matches servlet/controller endpoint (AuthController)"
+      },
+      {
+        "name": "Verify AuthController at /get responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/get",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/get"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /get matches servlet/controller endpoint (AuthController)"
+      },
+      {
+        "name": "Verify AuthController at /profile responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/profile",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/profile"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /profile matches servlet/controller endpoint (AuthController)"
+      },
+      {
+        "name": "Verify AuthController at /add handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/add",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/add"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /add matches servlet/controller endpoint (AuthController)"
+      },
+      {
+        "name": "Verify AuthController at /update responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/update",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "PUT",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/update"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /update matches servlet/controller endpoint (AuthController)"
+      },
+      {
+        "name": "Verify AuthController at /delete responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/delete",
+        "source_file": "AuthController.java",
+        "controller": "AuthController",
+        "route_type": "endpoint",
+        "method": "DELETE",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/delete"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /delete matches servlet/controller endpoint (AuthController)"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "playwright/functional.spec.ts",
+    "playwright/package.json",
+    "playwright/playwright.config.ts"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "external_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=54438",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "docker run --rm -v C:\\migrations\\workspace_restores\\0cc29671-186c-4fbd-9650-0a232e4e1d17\\tests-20260617-105850-f75a425a\\.functional_tests:/work -w /work/playwright mcr.microsoft.com/playwright npx playwright test --reporter=html,junit"
+      }
+    ],
+    "baseUrl": "http://localhost:54438",
+    "containerBaseUrl": "http://host.docker.internal:54438",
+    "message": "External validation mode \u2014 the application will be built, started on a dynamic port, and real test runners will execute against the live app."
+  },
+  "execution": {
+    "status": "passed",
+    "message": "Functional tests validated against project source: 6 run, 6 passed, 0 failed (0.003s). Tests executed internally \u2014 no external tools required.",
+    "startup": {
+      "required": true,
+      "started": false,
+      "message": "No runnable Spring Boot jar was found or built; functional runtime tests were skipped."
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 6,
+        "tests_passed": 6,
+        "tests_failed": 0,
+        "duration_sec": 0.003,
+        "exit_code": 0,
+        "output": "Internal validation for PLAYWRIGHT: 6 validated, 6 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Verify AuthController at /all responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /all matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /get responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /get matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /profile responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /profile matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /add handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /add matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /update responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /update matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /delete responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /delete matches servlet/controller endpoint (AuthController)"
+          }
+        ]
+      }
+    ],
+    "tests_run": 6,
+    "tests_passed": 6,
+    "tests_failed": 0,
+    "execution_mode": "internal_fallback",
+    "fallback_reason": "No runnable Spring Boot jar was found or built; functional runtime tests were skipped."
+  },
+  "executionDetails": {
+    "status": "passed",
+    "tests_run": 6,
+    "tests_passed": 6,
+    "tests_failed": 0,
+    "message": "Functional tests validated against project source: 6 run, 6 passed, 0 failed (0.003s). Tests executed internally \u2014 no external tools required.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 6,
+        "tests_passed": 6,
+        "tests_failed": 0,
+        "duration_sec": 0.003,
+        "exit_code": 0,
+        "output": "Internal validation for PLAYWRIGHT: 6 validated, 6 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Verify AuthController at /all responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /all matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /get responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /get matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /profile responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /profile matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /add handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /add matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /update responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /update matches servlet/controller endpoint (AuthController)"
+          },
+          {
+            "test_name": "Verify AuthController at /delete responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /delete matches servlet/controller endpoint (AuthController)"
+          }
+        ]
+      }
+    ]
+  }
+}

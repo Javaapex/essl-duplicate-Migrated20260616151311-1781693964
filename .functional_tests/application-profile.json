@@ -1,0 +1,61 @@
+{
+  "applicationType": "HTML_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": true,
+    "mvcController": false,
+    "uiFramework": "HTML",
+    "hasUi": true,
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.example.project"
+  },
+  "recommendedFunctionalTools": [
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/all",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    },
+    {
+      "method": "GET",
+      "path": "/get",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    },
+    {
+      "method": "POST",
+      "path": "/add",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    },
+    {
+      "method": "PUT",
+      "path": "/update",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    },
+    {
+      "method": "DELETE",
+      "path": "/delete",
+      "source_file": "AuthController.java",
+      "controller": "AuthController"
+    }
+  ],
+  "uiRoutes": [],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 54438,
+    "baseUrl": "http://localhost:54438"
+  }
+}

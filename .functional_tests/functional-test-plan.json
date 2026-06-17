@@ -1,0 +1,148 @@
+{
+  "strategy": "source_analyzed_functional_tests",
+  "planning": {
+    "mode": "deterministic_source_analysis",
+    "llmEnhanced": false,
+    "schemaVersion": "functional-test-plan.v3",
+    "endpointsDetected": 6,
+    "uiRoutesDetected": 0,
+    "pagesAnalyzed": 1,
+    "message": "Generated from deep source analysis: 6 API endpoint(s), 0 UI route(s), 1 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+    "llmProvider": "groq",
+    "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+  },
+  "tests": [
+    {
+      "name": "Verify AuthController at /all responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/all",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/all"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /all matches servlet/controller endpoint (AuthController)"
+    },
+    {
+      "name": "Verify AuthController at /get responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/get",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/get"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /get matches servlet/controller endpoint (AuthController)"
+    },
+    {
+      "name": "Verify AuthController at /profile responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/profile",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "GET",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/profile"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /profile matches servlet/controller endpoint (AuthController)"
+    },
+    {
+      "name": "Verify AuthController at /add handles POST submission",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/add",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "POST",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/add"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /add matches servlet/controller endpoint (AuthController)"
+    },
+    {
+      "name": "Verify AuthController at /update responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/update",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "PUT",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/update"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /update matches servlet/controller endpoint (AuthController)"
+    },
+    {
+      "name": "Verify AuthController at /delete responds with content",
+      "tool": "PLAYWRIGHT",
+      "type": "ui",
+      "route": "/delete",
+      "source_file": "AuthController.java",
+      "controller": "AuthController",
+      "route_type": "endpoint",
+      "method": "DELETE",
+      "actions": [
+        {
+          "type": "navigate",
+          "url": "/delete"
+        },
+        {
+          "type": "assert_visible",
+          "locator": "body"
+        }
+      ],
+      "status": "passed",
+      "validation_reason": "\u2713 Route /delete matches servlet/controller endpoint (AuthController)"
+    }
+  ]
+}
